@@ -6,6 +6,7 @@
 
 ### 🧑‍💻 About Me
 I'm a Full-Stack Developer who loves building secure, scalable and fast Web and Mobile apps everything from database design to pixel-perfect UIs on web and mobile. I enjoy crafting backends that are solid and secure, while building frontends that people actually find enjoyable to use. I care a lot about good UI, UX, security, and performance. Always learning, always picking up new frameworks, patterns, and challenges along the way.<br><br>
+
 Contact Me:
 <div align="left">
 
