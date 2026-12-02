@@ -45,7 +45,7 @@ Contact Me:
   <img src="https://cdn.simpleicons.org/fastify/white" alt="Fastify" title="Fastify" height="55"/>
 </p>
   Databases
- 
+
 <p>
   <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" title="PostgreSQL" height="55"/>
   <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" title="MongoDB" height="55"/>
