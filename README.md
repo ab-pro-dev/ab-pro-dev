@@ -96,7 +96,7 @@ Contact Me:
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&color=auto&height=40&section=header&text=&fontSize=0" width="100%"/>
 
-## 🔭 Currently Working On / Learning
+## 🔭 Currently Working On / Learning 
 
 <table>
 <tr>
